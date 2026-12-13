@@ -348,3 +348,11 @@ Disclaimer: This is a research project. Actual interstellar travel requires tech
 Last Updated: December 28, 2025
 Version: 0.1.0-alpha
 Status: Active Development
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `EXECUTIVE SUMMARY`
+2. `WHITEPAPER`
+3. `COMPREHENSIVE TECHNICAL IMPLEMENTATION`
